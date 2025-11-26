@@ -1,0 +1,137 @@
+.environment {
+    background-color: var(--background);
+    /* background: linear-gradient(0deg, var(--background-tertiary) 0%, var(--background-secondary) 20%, var(--background) 100%); */
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+}
+
+.shapes {
+    position: fixed;
+    display: block;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.shapes li {
+    position: absolute;
+    display: block;
+    list-style: none;
+
+    background-color: var(--background-tertiary);
+
+    transition: 0.3s;
+}
+
+.shapes li:hover {
+    transform: scale(0.9);
+}
+
+.shapes li:nth-child(1) {
+    left: 2%;
+    animation-delay: 0s;
+}
+
+.shapes li:nth-child(2) {
+    left: 16%;
+    animation-delay: 13s;
+}
+
+.shapes li:nth-child(3) {
+    left: 44%;
+    animation-delay: 4s;
+}
+
+.shapes li:nth-child(4) {
+    left: 63%;
+    animation-delay: 8s;
+}
+
+.shapes li:nth-child(5) {
+    left: 80%;
+    animation-delay: 19s;
+}
+
+.shapes li:nth-child(6) {
+    left: 4%;
+    animation-delay: 4s;
+}
+
+.shapes li:nth-child(7) {
+    left: 19%;
+    animation-delay: 12s;
+}
+
+.shapes li:nth-child(8) {
+    left: 39%;
+    animation-delay: 17s;
+}
+
+.shapes li:nth-child(9) {
+    left: 58%;
+    animation-delay: 2s;
+}
+
+.shapes li:nth-child(10) {
+    left: 78%;
+    animation-delay: 8s;
+}
+
+.up {
+    animation: move-up 25s linear infinite;
+    bottom: -30vh;
+}
+
+.down {
+    animation: move-down 25s linear infinite;
+    bottom: 100vh;
+}
+
+.large {
+    width: 15em;
+    height: 15em;
+}
+
+.medium {
+    width: 5em;
+    height: 5em;
+}
+
+.small {
+    width: 2em;
+    height: 2em;
+}
+
+@keyframes move-up {
+    0%{
+        translate: 0 0;
+        rotate: 0deg;
+        opacity: 1;
+        border-radius: 0;
+    }
+
+    100%{
+        translate: 0 -150vh;
+        rotate: 720deg;
+        opacity: 0;
+        border-radius: 50%;
+    }
+}
+
+@keyframes move-down {
+    0%{
+        translate: 0 0;
+        rotate: 0deg;
+        opacity: 1;
+        border-radius: 0;
+    }
+
+    100%{
+        translate: 0 150vh;
+        rotate: -720deg;
+        opacity: 0;
+        border-radius: 50%;
+    }
+}

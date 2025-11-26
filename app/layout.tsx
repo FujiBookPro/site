@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Header } from "./header";
+import { Background } from "./background";
 import "./globals.css";
-import styles from "./page.module.css";
+import styles from "./all.module.css";
 
 export const metadata: Metadata = {
   title: "Charlie's Awesome Website",
@@ -17,6 +18,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <div className={styles.page}>
+          <Background />
           <div className={styles.container}>
             <Header />
             <main>{children}</main>

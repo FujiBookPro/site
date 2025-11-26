@@ -1,5 +1,8 @@
 :root {
   --background: #fafafa;
+  --background-secondary: #dbeddb;
+  --background-tertiary: #99cd99;
+
   --foreground: #50a14f;
 
   --text-primary: #000;
