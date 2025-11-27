@@ -11,7 +11,7 @@
   min-height: 100vh;
   width: 50vw;
   min-width: 500px;
-  padding-top: 5vh;
+  padding-top: 1vh;
 
   /* background-color: var(--background); */
   backdrop-filter: blur(10px);
@@ -20,6 +20,18 @@
   flex-direction: column;
   align-items: flex-start;
   justify-content: flex-start;
+}
+
+.main {
+  height: 80vh;
+}
+
+.main p {
+  padding: 0.5em 0;
+}
+
+.main h1:not(:first-child) {
+  padding-top: 1em;
 }
 
 /* Enable hover only on non-touch devices */
