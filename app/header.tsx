@@ -10,7 +10,7 @@ export function Header() {
                 <a href="/about">About</a>
                 <a href="/projects">Projects</a>
                 <a href="/thoughts">Thoughts</a>
-                <img src="/globe.svg" alt="file"/>
+                <img src="/sun.svg" alt="file"/>
             </div>
         </header>
     );
